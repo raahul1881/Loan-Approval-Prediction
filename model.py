@@ -61,6 +61,9 @@ def train_model(csv_path="loan_approval_data.csv"):
         "DTI_Ratio_sq",
     ]
 
+
+
+
     X = df[feature_names].values
 
     # Scale features
